@@ -1,0 +1,23 @@
+name: Bug report
+description: 什么坏了,当时你在做什么
+labels: [bug]
+body:
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: 发生了什么
+      description: 预期是什么,实际是什么
+    validations:
+      required: true
+  - type: dropdown
+    id: env
+    attributes:
+      label: 环境
+      options:
+        - Windows
+        - macOS
+        - Linux
+        - Android
+        - iOS
+    validations:
+      required: true
